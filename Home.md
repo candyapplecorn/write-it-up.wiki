@@ -4,10 +4,10 @@ Welcome to the discourse wiki!
 
 [Discourse Heroku]()(this link is waiting to become real)
 
-- Home (the initial wiki page)
-- MVP List
-- Database Schema
-- Routes
-- Sample State
-- Component Hierarchy
-- Wireframes
++ Home (the initial wiki page)
++ [MVP List](MVP-List)
++ [Database Schema](Database-Schema)
++ [Routes](Routes)
++ [Sample State](Sample-State)
++ [Component Hierarchy](Component-Hierarchy)
++ [Wireframes](Wireframes)
