@@ -1,6 +1,8 @@
 Welcome to the discourse wiki!
 
-Todo: Make the following pages:
+# Discourse Proposal
+
+[Discourse Heroku]()(this link is waiting to become real)
 
 - Home (the initial wiki page)
 - MVP List
