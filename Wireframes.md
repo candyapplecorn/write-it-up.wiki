@@ -45,6 +45,18 @@
 
 ***
 
+## Sign Up -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/SignUp.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/SignUp.png)
+
+***
+
+## Log In -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/LogIn.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/LogIn.png)
+
+***
+
 ## StoryIndexItem Component -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryIndexItem.png)
 
 ![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryIndexItem.png)
