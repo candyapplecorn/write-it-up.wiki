@@ -15,6 +15,8 @@
 
 `has_many`: :Comments, :Stories, :Posts, :Likes, :Bookmarks*
 
+***
+
 ## `stories`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
@@ -30,6 +32,8 @@
 
 + `author_id` references `users`  
 
+***
+
 ## `likes`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -42,6 +46,8 @@
 + `:user_id` references `users`  
 + `:story_id` references `stories`
 + index on `[:story_id, :user_id], unique: true`
+
+***
 
 ## `comments`
 | column name       | data type | details                        |
@@ -59,6 +65,8 @@
 + `:story_id` references `stories`
 + index on `[:story_id, :user_id], unique: true`
 
+***
+
 ## `followings`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -74,6 +82,8 @@
 + validates :followee, uniqueness: { scope: :follower }
 
 
+***
+
 ## `tags`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -83,6 +93,8 @@
 `has_many` :taggings
 
 + index on `[:description], unique: true`
+
+***
 
 ## `taggings`
 | column name       | data type | details                        |
@@ -98,6 +110,8 @@
 + index on `[:tag_id, :story_id], unique: true`
 + validates :tag, uniqueness: { scope: :story }
 
+
+***
 
 ## `bookmarks`
 | column name       | data type | details                        |
