@@ -18,11 +18,6 @@
 
 ***
 
-## Edit Story -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
-
-![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
-
-***
 
 ## Search -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/Search.png)
 
@@ -35,6 +30,13 @@
 ![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryShow.png)
 
 ***
+
+## Edit Story -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
+
+***
+
 
 ## User Show -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/UserShow.png)
 
