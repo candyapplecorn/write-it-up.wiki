@@ -4,10 +4,45 @@
 
 ![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/SignedOutIndex.png)
 
-
 ***
-
 
 ## Signed In Index -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/SignedInIndex.png)
 
 ![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/SignedInIndex.png)
+
+***
+
+## Create Story -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/CreateStory.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/CreateStory.png)
+
+***
+
+## Edit Story -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/EditStory.png)
+
+***
+
+## Search -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/Search.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/Search.png)
+
+***
+
+## Story Show -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryShow.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryShow.png)
+
+***
+
+## User Show -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/UserShow.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/UserShow.png)
+
+
+***
+
+## StoryIndexItem Component -- [Full Size](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryIndexItem.png)
+
+![](https://raw.githubusercontent.com/candyapplecorn/discourse/master/wiki/assets/StoryIndexItem.png)
