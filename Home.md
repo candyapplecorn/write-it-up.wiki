@@ -4,7 +4,7 @@ Welcome to the discourse wiki!
 
 [Discourse Heroku]() (this link is waiting to become real)
 
-+ Home (the initial wiki page)
++ Home
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
 + [Routes](Routes)
