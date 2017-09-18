@@ -56,3 +56,5 @@ Note: likes does not include a `GET` route because stories will come with their 
 + `/stories/:story_id/edit` - edit a story
 + `/story/:story_id` - show a story
 + `/search` - show results for search by url `params`
++ `/following` - show followed users
++ `/bookmarks` - show bookmarked stories
