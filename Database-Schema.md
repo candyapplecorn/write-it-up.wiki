@@ -13,7 +13,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-`has_many`: :Comments, :Stories, :Posts, :Likes, :Bookmarks*
+`has_many`: :Comments, :Stories, :Likes, :Bookmarks*
 
 ***
 
