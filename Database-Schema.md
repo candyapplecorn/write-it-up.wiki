@@ -28,7 +28,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 `belongs_to`: Author <br>
-`has_many` :Likes, :Comments, :Tags*
+`has_many` :Likes, :Comments, :bookmarks, :Tags*
 
 + `author_id` references `users`  
 
